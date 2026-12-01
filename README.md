@@ -151,7 +151,8 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ## Output
 
-<img width="1920" height="1080" alt="dlcd exp no 6" src="https://github.com/user-attachments/assets/9949c807-0163-4616-a897-d8470e9ab053" />
+<img width="1920" height="1080" alt="EXPERIMENT 6" src="https://github.com/user-attachments/assets/f2a95eae-8ead-4c65-acff-8943dce3a379" />
+
 
 
 ## Viva-Voce Questions
